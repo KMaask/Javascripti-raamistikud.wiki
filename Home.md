@@ -14,7 +14,9 @@ sõlmede massiiv. [2]<br>
 # 3. Raamistiku ülesseadmine
 Lihtsaim viis raamistiku ülesseadmiseks on kasutada NPM-i ja Node.js-i, kirjutades käsureale "npm install -g create-react-app". See käsk seadistab kõik, mida vaja rakenduse React käivitamiseks.
 
-# 4. Komponendid
+# 4. Kontrollitavad komponendid
+HTML-is vormi elemendid nagu <input>, <textarea> ja <select> tavaliselt säilitavad oma seisundi ja ajakohastab seda vastavalt kasutaja sisendile. Reactis hoitakse muutuvat sisendit tavaliselt komponentide olekus ja seda värskendatakse ainult setState() abil.<br>
+Neid kahte saame ühendada, muutes Reacti oleku „tõe üheks allikaks”. Seejärel kontrollib vormi renderdav komponent React ka seda, mis selles vormis järgneval kasutaja sisendil toimub. Sisendvormi elementi, mille väärtust sellisel viisil React kontrollib, nimetatakse “kontrollitavaks komponendiks”.
 
 # 5. Ülesanded (mõtled välja vähemalt 3 ülesande juhendit) - lahendusi ei lisa
 # 6. Soovituslikud e-kursused koos lühikirjeldusega (vähemalt 2)
