@@ -19,7 +19,7 @@ Lihtsaim viis raamistiku ülesseadmiseks on kasutada NPM-i ja Node.js-i, kirjuta
 # 5. Ülesanded (mõtled välja vähemalt 3 ülesande juhendit) - lahendusi ei lisa
 # 6. Soovituslikud e-kursused koos lühikirjeldusega (vähemalt 2)
 # 7. Kasutatud allikad 
-[1] „React (JavaScripti raamistik)“, Vikipeedia [Võrgumaterjal]. Available: https://et.wikipedia.org/wiki/React_(JavaScripti_raamistik) [Kasutatud 22. 09. 2021]
+[1] „React (JavaScripti raamistik)“, Vikipeedia [Võrgumaterjal]. Available: https://et.wikipedia.org/wiki/React_(JavaScripti_raamistik) [Kasutatud 22. 09. 2021]<br>
 [2] „Glossary of React Terms“, React [Võrgumaterjal]. Available: https://reactjs.org/docs/glossary.html [Kasutatud 22. 09. 2021]
 
 # 8. Mäng
