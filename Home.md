@@ -9,7 +9,7 @@ tihti kasutatavate HTML elementide jaoks. JSX süntaksi kirjutamisel ei ole vaja
 tehaseid kasutada. [2]<br>
 **ReactNode** - ReactJS-i sõlm võib olla kas ReactJS element, string, number, või ReactJS
 sõlmede massiiv. [2]<br>
-**ReactComponent **- Reacti komponendid on väikesed korduvkasutatavad kooditükid, mis tagastavad lehele renderdatava elemendi React. [2]
+**ReactComponent** - Reacti komponendid on väikesed korduvkasutatavad kooditükid, mis tagastavad lehele renderdatava elemendi React. [2]
 
 # 3. Raamistiku ülesseadmine
 Lihtsaim viis raamistiku ülesseadmiseks on kasutada NPM-i ja Node.js-i, kirjutades käsureale "npm install -g create-react-app". See käsk seadistab kõik, mida vaja rakenduse React käivitamiseks.
