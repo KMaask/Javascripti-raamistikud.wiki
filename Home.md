@@ -23,4 +23,5 @@ Lihtsaim viis raamistiku ülesseadmiseks on kasutada NPM-i ja Node.js-i, kirjuta
 [1] „React (JavaScripti raamistik)“, Vikipeedia [Võrgumaterjal]. Available: https://et.wikipedia.org/wiki/React_(JavaScripti_raamistik) [Kasutatud 22. 09. 2021]
 [2] „Glossary of React Terms“, React [Võrgumaterjal]. Available: https://reactjs.org/docs/glossary.html [Kasutatud 22. 09. 2021]
 
-# 8. Mäng - Luua tuleks ka valitud raamistikku kasutades, õpetlik mäng. Mäng peab veebikeskkonna kasutajale midagi õpetama või kontrollima teadmisi, mängu kujunduse võid ise luua. Lahendus peab asuma samas repositooriumis kus asuvad ülesannete lahendused.
+# 8. Mäng
+
