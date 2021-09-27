@@ -16,13 +16,14 @@ Lihtsaim viis raamistiku ülesseadmiseks on kasutada NPM-i ja Node.js-i, kirjuta
 
 # 4. Kontrollitavad komponendid
 HTML-is vormi elemendid nagu <input>, <textarea> ja <select> tavaliselt säilitavad oma seisundi ja ajakohastab seda vastavalt kasutaja sisendile. Reactis hoitakse muutuvat sisendit tavaliselt komponentide olekus ja seda värskendatakse ainult setState() abil.<br>
-Neid kahte saame ühendada, muutes Reacti oleku „tõe üheks allikaks”. Seejärel kontrollib vormi renderdav komponent React ka seda, mis selles vormis järgneval kasutaja sisendil toimub. Sisendvormi elementi, mille väärtust sellisel viisil React kontrollib, nimetatakse “kontrollitavaks komponendiks”.
+Neid kahte saame ühendada, muutes Reacti oleku „tõe üheks allikaks”. Seejärel kontrollib vormi renderdav komponent React ka seda, mis selles vormis järgneval kasutaja sisendil toimub. Sisendvormi elementi, mille väärtust sellisel viisil React kontrollib, nimetatakse “kontrollitavaks komponendiks”.[3]
 
 # 5. Ülesanded
 # 6. Soovituslikud e-kursused
 # 7. Kasutatud allikad 
 [1] „React (JavaScripti raamistik)“, Vikipeedia [Võrgumaterjal]. Available: https://et.wikipedia.org/wiki/React_(JavaScripti_raamistik) [Kasutatud 22. 09. 2021]<br>
 [2] „Glossary of React Terms“, React [Võrgumaterjal]. Available: https://reactjs.org/docs/glossary.html [Kasutatud 22. 09. 2021]
+[3] „Forms“, React [Võrgumaterjal]. Available: https://reactjs.org/docs/forms.html#controlled-components [Kasutatud 22. 09. 2021]
 
 # 8. Mäng
 
