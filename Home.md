@@ -28,7 +28,7 @@ Kasutada _React Component_-i ja _state_.<br>
 ## 2. Ülesanne - _Image toggle_
 Luua funktsioon toggle(), mille sisuks on pildi atribuudi muutmine.
 Lisada _const_, mis kuvab pilti. Pildile peale klikkides käivitatakse funktsioon toggle(), mis muudab ära pildi _src_ ja _alt_.<br>
-Näide
+Näide<br>
 `e.target.setAttribute( 'src', 'https://source.unsplash.com/Qmox1MkYDnY');`
 `e.target.setAttribute('alt', 'cat');`
 
