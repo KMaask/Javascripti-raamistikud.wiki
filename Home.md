@@ -19,7 +19,7 @@ HTML-is vormi elemendid nagu `<input>`, `<textarea>` ja `<select>` tavaliselt s�
 Neid kahte saame ühendada, muutes Reacti oleku „tõe üheks allikaks”. Seejärel kontrollib vormi renderdav komponent React ka seda, mis selles vormis järgneval kasutaja sisendil toimub. Sisendvormi elementi, mille väärtust sellisel viisil React kontrollib, nimetatakse “kontrollitavaks komponendiks”.[3]
 
 # 5. Ülesanded
-## 1. Ülesanne - `Button color toggle`
+## 1. Ülesanne - _Button color toggle_
 Luua nupp, mille peale klikkides, muudetakse nupu värvi.
 Kasutada _React Component_-i ja _state_.<br>
 **Näide** nupu klassi muutmisest
@@ -33,13 +33,17 @@ Lisada _const_, mis kuvab pilti. Pildile peale klikkides käivitatakse funktsioo
 `e.target.setAttribute('alt', 'cat');`
 
 ## 3. Ülesanne - _Form validation_
-Luua react form, mille väljad on valideeritud (_required_).
+Luua reacti vorm, mille väljad on valideeritud (_required_).
 
 # 6. Soovituslikud e-kursused
+[https://www.codecademy.com/learn/react-101](https://www.codecademy.com/learn/react-101) - 20 tunnine kursus, mis annab põhjalikuma ülevaate Reactist.<br>
+[https://www.w3schools.com/REACT/DEFAULT.ASP](https://www.w3schools.com/REACT/DEFAULT.ASP) - Lühiülevaade, kuidas reactiga alustada ja seda kasutada.
+
 # 7. Kasutatud allikad 
 [1] „React (JavaScripti raamistik)“, Vikipeedia [Võrgumaterjal]. Available: https://et.wikipedia.org/wiki/React_(JavaScripti_raamistik) [Kasutatud 22. 09. 2021]<br>
 [2] „Glossary of React Terms“, React [Võrgumaterjal]. Available: https://reactjs.org/docs/glossary.html [Kasutatud 22. 09. 2021]
 [3] „Forms“, React [Võrgumaterjal]. Available: https://reactjs.org/docs/forms.html#controlled-components [Kasutatud 22. 09. 2021]
 
 # 8. Mäng
+Loodud mäng "Flag quiz" kontrollib kasutaja teadmisi riigilippude valdkonnas.
 
