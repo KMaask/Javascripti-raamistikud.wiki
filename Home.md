@@ -19,6 +19,11 @@ HTML-is vormi elemendid nagu <input>, <textarea> ja <select> tavaliselt säilita
 Neid kahte saame ühendada, muutes Reacti oleku „tõe üheks allikaks”. Seejärel kontrollib vormi renderdav komponent React ka seda, mis selles vormis järgneval kasutaja sisendil toimub. Sisendvormi elementi, mille väärtust sellisel viisil React kontrollib, nimetatakse “kontrollitavaks komponendiks”.[3]
 
 # 5. Ülesanded
+## 1. Ülesanne
+Luua nupp, millele peale klikkides, muudetakse nupu värvi.
+Kasutada _React Component_-i ja _state_.
+**Näide** nupu klassi muutmisest
+`let btn_class = this.state.blue ? "blueButton" : "greenButton";`
 # 6. Soovituslikud e-kursused
 # 7. Kasutatud allikad 
 [1] „React (JavaScripti raamistik)“, Vikipeedia [Võrgumaterjal]. Available: https://et.wikipedia.org/wiki/React_(JavaScripti_raamistik) [Kasutatud 22. 09. 2021]<br>
