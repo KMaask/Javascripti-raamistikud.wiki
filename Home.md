@@ -27,11 +27,13 @@ Kasutada _React Component_-i ja _state_.<br>
 
 ## 2. Ülesanne - _Image toggle_
 Luua funktsioon toggle(), mille sisuks on pildi atribuudi muutmine.
-Lisada _const_, mis kuvab pilti. Pildile peale klikkides käivitatakse funktsioon toggle(), mis muudab ära pildi _src_ ja _alt_.<br>
-Näide<br>
+Lisada _const_, mis kuvab pilti. Pildile peale klikkides käivitatakse funktsioon toggle(), mis muudab ära pildi _src_ ja _alt_ väärtused.<br>
+**Näide**<br>
 `e.target.setAttribute( 'src', 'https://source.unsplash.com/Qmox1MkYDnY');`
 `e.target.setAttribute('alt', 'cat');`
 
+## 3. Ülesanne - _Form validation_
+Luua react form, mille väljad on valideeritud (_required_).
 
 # 6. Soovituslikud e-kursused
 # 7. Kasutatud allikad 
